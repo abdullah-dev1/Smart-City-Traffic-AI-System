@@ -29,10 +29,17 @@ This system simulates a real-world smart city environment where emergency respon
 The system is divided into modular components for scalability and clarity:
 
 Request Layer is Handles incoming vehicle requests
+
 Search Module is Finds and filters relevant data/routes
+
 Logic Module is Applies rule-based decision logic
+
 ANN Module is Predicts priority using trained neural model
+
 CSP Module is Solves routing constraints optimally
+
 Router Module is Assigns final traffic decisions
+
 Response Module is Returns structured output
+
 Authentication Module is Handles user login security
